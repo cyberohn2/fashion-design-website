@@ -11,15 +11,15 @@ export async function proxy(request: NextRequest) {
     data: { user },
   } = await supabase.auth.getUser();
 
-  if (!user) {
-    const loginUrl = new URL("/login", request.url);
-    loginUrl.searchParams.set(
-      "from",
-      request.nextUrl.pathname + request.nextUrl.search,
-    );
+  // if (!user) {
+  //   const loginUrl = new URL("/login", request.url);
+  //   loginUrl.searchParams.set(
+  //     "from",
+  //     request.nextUrl.pathname + request.nextUrl.search,
+  //   );
 
-    return NextResponse.redirect(loginUrl);
-  }
+  //   return NextResponse.redirect(loginUrl);
+  // }
 
   return response;
 }

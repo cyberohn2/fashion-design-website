@@ -10,15 +10,15 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
   }
 
   const forForm = {
-    id: dressDetails.id,
-    title: dressDetails.title,
-    description: dressDetails.description,
-    category: dressDetails.category,
-    type: dressDetails.type,
-    gender: dressDetails.gender,
-    basePrice: Number(dressDetails.base_price),
-    stockQuantity: dressDetails.stock,
-    imagesUrl: dressDetails.images,
+    id: dressDetails.id || "",
+    title: dressDetails.title || "",
+    description: dressDetails.description || "",
+    category: dressDetails.category || "",
+    type: dressDetails.type || "",
+    gender: dressDetails.gender || "",
+    basePrice: Number(dressDetails.base_price) || 0,
+    stockQuantity: dressDetails.stock || 0,
+    imagesUrl: dressDetails.images || [],
     isPublished: dressDetails.isPublished,
   };
   

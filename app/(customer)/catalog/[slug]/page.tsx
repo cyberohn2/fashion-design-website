@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
   return (
     <main className="pt-24 container mx-auto px-4 min-h-screen">
-      <DressPage dress={dress} />
+      <DressPage dress={dress as DressType} />
     </main>
   );
 }
